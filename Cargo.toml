@@ -1,0 +1,6 @@
+[package]
+name = "regex-rs"
+version = "0.1.0"
+authors = ["GiveMe30Dollars"]
+edition = "2021"
+rust-version = "1.80"
